@@ -16,6 +16,7 @@ The repo is organized as product-style case studies rather than an archive. Proj
 | [GeoPandas urban analysis workflows](projects/geopandas-urban-analysis-notebooks/) | Reusable Python geospatial data pipeline patterns | Python, GeoPandas, Shapely |
 | [Seattle crime dashboard workflow](projects/seattle-crime-dashboard/) | Public-safety event analysis and campus-area buffer dashboard | Socrata API, GeoPandas, Folium |
 | [Air quality and census overlay](projects/air-quality-census-overlay/) | Environmental exposure screening with area-weighted overlay | ArcGIS FeatureServer, GeoPandas |
+ [Washington forest disturbance hotspots](projects/washington-forest-disturbance/) | Ecoregion and county-level cumulative disturbance analysis, 2004-2024 | QGIS, spatial joins, statistical summarization |
 
 ## Core Skills
 
